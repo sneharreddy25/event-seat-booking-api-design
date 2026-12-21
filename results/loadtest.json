@@ -1,0 +1,3177 @@
+[
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "same_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 41.4,
+   "all_done_ms": 182.7,
+   "p50_ms": 115.1,
+   "p99_ms": 142.2
+  },
+  "responses": {
+   "201": 1,
+   "409:seat_unavailable": 499
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": true,
+  "wall_s": 1.19,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "same_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 48.5,
+   "all_done_ms": 217.1,
+   "p50_ms": 127.6,
+   "p99_ms": 174.0
+  },
+  "responses": {
+   "201": 1,
+   "409:seat_unavailable": 499
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": true,
+  "wall_s": 1.23,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "same_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 49.3,
+   "all_done_ms": 206.7,
+   "p50_ms": 128.0,
+   "p99_ms": 163.6
+  },
+  "responses": {
+   "201": 1,
+   "409:seat_unavailable": 499
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": true,
+  "wall_s": 1.23,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "any_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 49.6,
+   "all_done_ms": 228.7,
+   "p50_ms": 125.0,
+   "p99_ms": 186.4
+  },
+  "responses": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": true,
+  "wall_s": 1.26,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "any_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 36.1,
+   "all_done_ms": 189.3,
+   "p50_ms": 104.9,
+   "p99_ms": 157.8
+  },
+  "responses": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": true,
+  "wall_s": 1.23,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "any_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 43.3,
+   "all_done_ms": 187.9,
+   "p50_ms": 125.3,
+   "p99_ms": 146.3
+  },
+  "responses": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": true,
+  "wall_s": 1.2,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "random_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 54.7,
+   "all_done_ms": 214.8,
+   "p50_ms": 143.0,
+   "p99_ms": 164.8
+  },
+  "responses": {
+   "201": 50,
+   "409:seat_unavailable": 450
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": true,
+  "wall_s": 1.24,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "random_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 46.9,
+   "all_done_ms": 195.3,
+   "p50_ms": 113.4,
+   "p99_ms": 162.1
+  },
+  "responses": {
+   "201": 50,
+   "409:seat_unavailable": 450
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": true,
+  "wall_s": 1.22,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "random_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 44.0,
+   "all_done_ms": 218.3,
+   "p50_ms": 137.9,
+   "p99_ms": 183.7
+  },
+  "responses": {
+   "201": 50,
+   "409:seat_unavailable": 450
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": true,
+  "wall_s": 1.25,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "full_flow",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 43.1,
+   "all_done_ms": 182.1,
+   "p50_ms": 117.3,
+   "p99_ms": 139.5
+  },
+  "confirm_timing": {
+   "n": 100,
+   "send_spread_ms": 37.1,
+   "all_done_ms": 70.9,
+   "p50_ms": 32.6,
+   "p99_ms": 56.8
+  },
+  "holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "confirms": {
+   "200": 100
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": true,
+  "wall_s": 2.31,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "full_flow",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 40.3,
+   "all_done_ms": 186.9,
+   "p50_ms": 92.8,
+   "p99_ms": 151.9
+  },
+  "confirm_timing": {
+   "n": 100,
+   "send_spread_ms": 38.5,
+   "all_done_ms": 66.3,
+   "p50_ms": 25.3,
+   "p99_ms": 54.3
+  },
+  "holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "confirms": {
+   "200": 100
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": true,
+  "wall_s": 2.27,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "full_flow",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 44.7,
+   "all_done_ms": 186.0,
+   "p50_ms": 128.3,
+   "p99_ms": 143.8
+  },
+  "confirm_timing": {
+   "n": 100,
+   "send_spread_ms": 47.4,
+   "all_done_ms": 75.5,
+   "p50_ms": 24.6,
+   "p99_ms": 62.1
+  },
+  "holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "confirms": {
+   "200": 100
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": true,
+  "wall_s": 2.29,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "expiry_race",
+  "run": 1,
+  "timing": {
+   "n": 550,
+   "send_spread_ms": 44.9,
+   "all_done_ms": 210.4,
+   "p50_ms": 115.3,
+   "p99_ms": 176.0
+  },
+  "wave_a": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "race_late_confirms": {
+   "410:hold_expired": 50
+  },
+  "race_new_holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "b_confirms": {
+   "200": 50
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": true,
+  "wall_s": 5.41,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 100,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "expiry_race",
+  "run": 2,
+  "timing": {
+   "n": 550,
+   "send_spread_ms": 48.9,
+   "all_done_ms": 218.6,
+   "p50_ms": 118.5,
+   "p99_ms": 177.5
+  },
+  "wave_a": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "race_late_confirms": {
+   "410:hold_expired": 50
+  },
+  "race_new_holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "b_confirms": {
+   "200": 50
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": true,
+  "wall_s": 5.43,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 100,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "expiry_race",
+  "run": 3,
+  "timing": {
+   "n": 550,
+   "send_spread_ms": 46.9,
+   "all_done_ms": 242.4,
+   "p50_ms": 127.2,
+   "p99_ms": 202.8
+  },
+  "wave_a": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "race_late_confirms": {
+   "410:hold_expired": 50
+  },
+  "race_new_holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "b_confirms": {
+   "200": 50
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": true,
+  "wall_s": 5.47,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 100,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "chaos",
+  "run": 1,
+  "duration_s": 10.0,
+  "requests": 21038,
+  "responses": {
+   "200": 51,
+   "201": 104,
+   "409": 20880,
+   "410": 3
+  },
+  "holds_granted": 104,
+  "confirmed": 50,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.3,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 104,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "chaos",
+  "run": 2,
+  "duration_s": 10.0,
+  "requests": 21462,
+  "responses": {
+   "200": 33,
+   "201": 84,
+   "409": 21344,
+   "410": 1
+  },
+  "holds_granted": 84,
+  "confirmed": 50,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.31,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 84,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-1w",
+  "store": "memory",
+  "workers": 1,
+  "note": "single process, asyncio lock",
+  "scenario": "chaos",
+  "run": 3,
+  "duration_s": 10.0,
+  "requests": 19632,
+  "responses": {
+   "200": 48,
+   "201": 99,
+   "409": 19484,
+   "410": 1
+  },
+  "holds_granted": 99,
+  "confirmed": 50,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.3,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 99,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "same_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 53.6,
+   "all_done_ms": 441.7,
+   "p50_ms": 168.3,
+   "p99_ms": 267.4
+  },
+  "responses": {
+   "201": 1,
+   "409:seat_unavailable": 499
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": true,
+  "wall_s": 1.47,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "same_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 47.4,
+   "all_done_ms": 755.1,
+   "p50_ms": 205.4,
+   "p99_ms": 326.0
+  },
+  "responses": {
+   "201": 1,
+   "409:seat_unavailable": 499
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": true,
+  "wall_s": 1.77,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "same_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 41.0,
+   "all_done_ms": 343.4,
+   "p50_ms": 160.7,
+   "p99_ms": 254.3
+  },
+  "responses": {
+   "201": 1,
+   "409:seat_unavailable": 499
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": true,
+  "wall_s": 1.36,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "any_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 46.6,
+   "all_done_ms": 544.9,
+   "p50_ms": 218.9,
+   "p99_ms": 349.8
+  },
+  "responses": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": true,
+  "wall_s": 1.57,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "any_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 44.2,
+   "all_done_ms": 648.7,
+   "p50_ms": 197.7,
+   "p99_ms": 349.9
+  },
+  "responses": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": true,
+  "wall_s": 1.7,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "any_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 50.0,
+   "all_done_ms": 375.8,
+   "p50_ms": 194.4,
+   "p99_ms": 305.3
+  },
+  "responses": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": true,
+  "wall_s": 1.39,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "random_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 52.9,
+   "all_done_ms": 863.9,
+   "p50_ms": 220.9,
+   "p99_ms": 430.2
+  },
+  "responses": {
+   "201": 50,
+   "409:seat_unavailable": 450
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": true,
+  "wall_s": 1.88,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "random_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 56.9,
+   "all_done_ms": 547.5,
+   "p50_ms": 227.8,
+   "p99_ms": 349.7
+  },
+  "responses": {
+   "201": 50,
+   "409:seat_unavailable": 450
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": true,
+  "wall_s": 1.58,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "random_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 40.3,
+   "all_done_ms": 547.8,
+   "p50_ms": 233.1,
+   "p99_ms": 346.6
+  },
+  "responses": {
+   "201": 50,
+   "409:seat_unavailable": 450
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": true,
+  "wall_s": 1.58,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "full_flow",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 46.8,
+   "all_done_ms": 445.6,
+   "p50_ms": 206.0,
+   "p99_ms": 282.7
+  },
+  "confirm_timing": {
+   "n": 100,
+   "send_spread_ms": 49.6,
+   "all_done_ms": 282.5,
+   "p50_ms": 71.5,
+   "p99_ms": 207.6
+  },
+  "holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "confirms": {
+   "200": 100
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": true,
+  "wall_s": 2.79,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "full_flow",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 52.3,
+   "all_done_ms": 387.0,
+   "p50_ms": 203.0,
+   "p99_ms": 318.7
+  },
+  "confirm_timing": {
+   "n": 100,
+   "send_spread_ms": 37.1,
+   "all_done_ms": 374.7,
+   "p50_ms": 68.6,
+   "p99_ms": 244.6
+  },
+  "holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "confirms": {
+   "200": 100
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": true,
+  "wall_s": 2.78,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "full_flow",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 49.3,
+   "all_done_ms": 441.2,
+   "p50_ms": 203.5,
+   "p99_ms": 314.8
+  },
+  "confirm_timing": {
+   "n": 100,
+   "send_spread_ms": 66.7,
+   "all_done_ms": 254.5,
+   "p50_ms": 89.2,
+   "p99_ms": 176.6
+  },
+  "holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "confirms": {
+   "200": 100
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": true,
+  "wall_s": 2.73,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "expiry_race",
+  "run": 1,
+  "timing": {
+   "n": 550,
+   "send_spread_ms": 55.1,
+   "all_done_ms": 464.4,
+   "p50_ms": 233.7,
+   "p99_ms": 362.5
+  },
+  "wave_a": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "race_late_confirms": {
+   "410:hold_expired": 50
+  },
+  "race_new_holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "b_confirms": {
+   "200": 50
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": true,
+  "wall_s": 5.87,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 100,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "expiry_race",
+  "run": 2,
+  "timing": {
+   "n": 550,
+   "send_spread_ms": 37.7,
+   "all_done_ms": 521.2,
+   "p50_ms": 177.3,
+   "p99_ms": 295.1
+  },
+  "wave_a": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "race_late_confirms": {
+   "410:hold_expired": 50
+  },
+  "race_new_holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "b_confirms": {
+   "200": 50
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": true,
+  "wall_s": 6.12,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 100,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "expiry_race",
+  "run": 3,
+  "timing": {
+   "n": 550,
+   "send_spread_ms": 47.2,
+   "all_done_ms": 527.9,
+   "p50_ms": 233.1,
+   "p99_ms": 353.1
+  },
+  "wave_a": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "race_late_confirms": {
+   "410:hold_expired": 50
+  },
+  "race_new_holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "b_confirms": {
+   "200": 50
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": true,
+  "wall_s": 6.33,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 100,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "chaos",
+  "run": 1,
+  "duration_s": 10.0,
+  "requests": 8267,
+  "responses": {
+   "200": 42,
+   "201": 99,
+   "409": 8119,
+   "410": 7
+  },
+  "holds_granted": 99,
+  "confirmed": 50,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.55,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 99,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "chaos",
+  "run": 2,
+  "duration_s": 10.0,
+  "requests": 7443,
+  "responses": {
+   "200": 58,
+   "201": 121,
+   "409": 7251,
+   "410": 13
+  },
+  "holds_granted": 121,
+  "confirmed": 50,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.55,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 121,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "sqlite-4w",
+  "store": "sqlite",
+  "workers": 4,
+  "note": "4 processes sharing one SQLite file",
+  "scenario": "chaos",
+  "run": 3,
+  "duration_s": 10.0,
+  "requests": 7345,
+  "responses": {
+   "200": 43,
+   "201": 102,
+   "409": 7191,
+   "410": 9
+  },
+  "holds_granted": 102,
+  "confirmed": 49,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.72,
+  "verify": {
+   "bookings": 49,
+   "hold_records": 102,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "same_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 42.5,
+   "all_done_ms": 838.4,
+   "p50_ms": 516.8,
+   "p99_ms": 792.5
+  },
+  "responses": {
+   "201": 1,
+   "409:seat_unavailable": 499
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": true,
+  "wall_s": 1.85,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "same_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 63.6,
+   "all_done_ms": 776.0,
+   "p50_ms": 493.9,
+   "p99_ms": 709.4
+  },
+  "responses": {
+   "201": 1,
+   "409:seat_unavailable": 499
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": true,
+  "wall_s": 1.79,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "same_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 44.9,
+   "all_done_ms": 809.7,
+   "p50_ms": 521.3,
+   "p99_ms": 764.1
+  },
+  "responses": {
+   "201": 1,
+   "409:seat_unavailable": 499
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": true,
+  "wall_s": 1.84,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "any_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 42.0,
+   "all_done_ms": 380.8,
+   "p50_ms": 276.9,
+   "p99_ms": 350.7
+  },
+  "responses": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": true,
+  "wall_s": 1.41,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "any_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 52.8,
+   "all_done_ms": 449.9,
+   "p50_ms": 278.8,
+   "p99_ms": 397.2
+  },
+  "responses": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": true,
+  "wall_s": 1.5,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "any_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 60.9,
+   "all_done_ms": 370.0,
+   "p50_ms": 253.9,
+   "p99_ms": 326.1
+  },
+  "responses": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": true,
+  "wall_s": 1.38,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "random_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 49.0,
+   "all_done_ms": 453.8,
+   "p50_ms": 284.8,
+   "p99_ms": 410.7
+  },
+  "responses": {
+   "201": 50,
+   "409:seat_unavailable": 450
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": true,
+  "wall_s": 1.48,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "random_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 47.0,
+   "all_done_ms": 415.4,
+   "p50_ms": 256.6,
+   "p99_ms": 366.2
+  },
+  "responses": {
+   "201": 50,
+   "409:seat_unavailable": 450
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": true,
+  "wall_s": 1.44,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "random_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 46.0,
+   "all_done_ms": 453.1,
+   "p50_ms": 281.6,
+   "p99_ms": 419.1
+  },
+  "responses": {
+   "201": 50,
+   "409:seat_unavailable": 450
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": true,
+  "wall_s": 1.48,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "full_flow",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 36.8,
+   "all_done_ms": 383.9,
+   "p50_ms": 242.0,
+   "p99_ms": 350.3
+  },
+  "confirm_timing": {
+   "n": 100,
+   "send_spread_ms": 110.7,
+   "all_done_ms": 177.0,
+   "p50_ms": 84.2,
+   "p99_ms": 121.8
+  },
+  "holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "confirms": {
+   "200": 100
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": true,
+  "wall_s": 2.64,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "full_flow",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 46.3,
+   "all_done_ms": 363.1,
+   "p50_ms": 217.2,
+   "p99_ms": 316.8
+  },
+  "confirm_timing": {
+   "n": 100,
+   "send_spread_ms": 33.4,
+   "all_done_ms": 152.4,
+   "p50_ms": 80.5,
+   "p99_ms": 122.5
+  },
+  "holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "confirms": {
+   "200": 100
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": true,
+  "wall_s": 2.54,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "full_flow",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 54.3,
+   "all_done_ms": 449.8,
+   "p50_ms": 271.7,
+   "p99_ms": 402.2
+  },
+  "confirm_timing": {
+   "n": 100,
+   "send_spread_ms": 46.2,
+   "all_done_ms": 174.2,
+   "p50_ms": 85.8,
+   "p99_ms": 128.4
+  },
+  "holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "confirms": {
+   "200": 100
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": true,
+  "wall_s": 2.65,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "expiry_race",
+  "run": 1,
+  "timing": {
+   "n": 550,
+   "send_spread_ms": 64.9,
+   "all_done_ms": 474.8,
+   "p50_ms": 248.3,
+   "p99_ms": 412.7
+  },
+  "wave_a": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "race_late_confirms": {
+   "410:hold_expired": 50
+  },
+  "race_new_holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "b_confirms": {
+   "200": 50
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": true,
+  "wall_s": 5.8,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 100,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "expiry_race",
+  "run": 2,
+  "timing": {
+   "n": 550,
+   "send_spread_ms": 44.3,
+   "all_done_ms": 388.8,
+   "p50_ms": 242.2,
+   "p99_ms": 349.4
+  },
+  "wave_a": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "race_late_confirms": {
+   "410:hold_expired": 50
+  },
+  "race_new_holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "b_confirms": {
+   "200": 50
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": true,
+  "wall_s": 5.7,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 100,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "expiry_race",
+  "run": 3,
+  "timing": {
+   "n": 550,
+   "send_spread_ms": 73.9,
+   "all_done_ms": 498.9,
+   "p50_ms": 303.3,
+   "p99_ms": 443.6
+  },
+  "wave_a": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "race_late_confirms": {
+   "410:hold_expired": 50
+  },
+  "race_new_holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "b_confirms": {
+   "200": 50
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": true,
+  "wall_s": 5.83,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 100,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "chaos",
+  "run": 1,
+  "duration_s": 10.0,
+  "requests": 5886,
+  "responses": {
+   "200": 66,
+   "201": 144,
+   "409": 5648,
+   "410": 28
+  },
+  "holds_granted": 144,
+  "confirmed": 50,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.83,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 144,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "chaos",
+  "run": 2,
+  "duration_s": 10.0,
+  "requests": 6092,
+  "responses": {
+   "200": 55,
+   "201": 132,
+   "409": 5878,
+   "410": 27
+  },
+  "holds_granted": 132,
+  "confirmed": 50,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.65,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 132,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "postgres-4w",
+  "store": "postgres",
+  "workers": 4,
+  "note": "4 processes sharing PostgreSQL",
+  "scenario": "chaos",
+  "run": 3,
+  "duration_s": 10.0,
+  "requests": 6644,
+  "responses": {
+   "200": 36,
+   "201": 93,
+   "409": 6508,
+   "410": 7
+  },
+  "holds_granted": 93,
+  "confirmed": 50,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.84,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 93,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "same_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 35.8,
+   "all_done_ms": 252.1,
+   "p50_ms": 196.0,
+   "p99_ms": 226.5
+  },
+  "responses": {
+   "201": 1,
+   "409:seat_unavailable": 499
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": true,
+  "wall_s": 1.26,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "same_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 49.3,
+   "all_done_ms": 253.5,
+   "p50_ms": 187.5,
+   "p99_ms": 213.5
+  },
+  "responses": {
+   "201": 1,
+   "409:seat_unavailable": 499
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": true,
+  "wall_s": 1.26,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "same_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 41.4,
+   "all_done_ms": 258.9,
+   "p50_ms": 198.2,
+   "p99_ms": 237.0
+  },
+  "responses": {
+   "201": 1,
+   "409:seat_unavailable": 499
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": true,
+  "wall_s": 1.28,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "any_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 43.0,
+   "all_done_ms": 274.8,
+   "p50_ms": 181.1,
+   "p99_ms": 236.9
+  },
+  "responses": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": true,
+  "wall_s": 1.3,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "any_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 49.4,
+   "all_done_ms": 263.2,
+   "p50_ms": 182.2,
+   "p99_ms": 235.5
+  },
+  "responses": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": true,
+  "wall_s": 1.27,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "any_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 39.6,
+   "all_done_ms": 241.7,
+   "p50_ms": 189.7,
+   "p99_ms": 220.0
+  },
+  "responses": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": true,
+  "wall_s": 1.26,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "random_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 49.1,
+   "all_done_ms": 254.6,
+   "p50_ms": 175.6,
+   "p99_ms": 228.0
+  },
+  "responses": {
+   "201": 50,
+   "409:seat_unavailable": 450
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": true,
+  "wall_s": 1.29,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "random_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 90.1,
+   "all_done_ms": 444.5,
+   "p50_ms": 325.2,
+   "p99_ms": 383.1
+  },
+  "responses": {
+   "201": 50,
+   "409:seat_unavailable": 450
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": true,
+  "wall_s": 1.46,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "random_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 54.9,
+   "all_done_ms": 269.3,
+   "p50_ms": 211.7,
+   "p99_ms": 235.4
+  },
+  "responses": {
+   "201": 50,
+   "409:seat_unavailable": 450
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": true,
+  "wall_s": 1.29,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "full_flow",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 53.0,
+   "all_done_ms": 265.4,
+   "p50_ms": 209.3,
+   "p99_ms": 238.3
+  },
+  "confirm_timing": {
+   "n": 100,
+   "send_spread_ms": 26.4,
+   "all_done_ms": 63.8,
+   "p50_ms": 30.6,
+   "p99_ms": 45.4
+  },
+  "holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "confirms": {
+   "200": 100
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": true,
+  "wall_s": 2.37,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "full_flow",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 75.8,
+   "all_done_ms": 316.0,
+   "p50_ms": 227.9,
+   "p99_ms": 253.8
+  },
+  "confirm_timing": {
+   "n": 100,
+   "send_spread_ms": 42.2,
+   "all_done_ms": 81.6,
+   "p50_ms": 37.6,
+   "p99_ms": 76.7
+  },
+  "holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "confirms": {
+   "200": 100
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": true,
+  "wall_s": 2.42,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "full_flow",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 51.3,
+   "all_done_ms": 248.0,
+   "p50_ms": 191.1,
+   "p99_ms": 217.3
+  },
+  "confirm_timing": {
+   "n": 100,
+   "send_spread_ms": 46.1,
+   "all_done_ms": 88.5,
+   "p50_ms": 41.2,
+   "p99_ms": 78.1
+  },
+  "holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "confirms": {
+   "200": 100
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": true,
+  "wall_s": 2.37,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 50,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "expiry_race",
+  "run": 1,
+  "timing": {
+   "n": 550,
+   "send_spread_ms": 50.0,
+   "all_done_ms": 223.4,
+   "p50_ms": 138.8,
+   "p99_ms": 199.2
+  },
+  "wave_a": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "race_late_confirms": {
+   "410:hold_expired": 50
+  },
+  "race_new_holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "b_confirms": {
+   "200": 50
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": true,
+  "wall_s": 5.51,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 100,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "expiry_race",
+  "run": 2,
+  "timing": {
+   "n": 550,
+   "send_spread_ms": 47.0,
+   "all_done_ms": 211.1,
+   "p50_ms": 146.5,
+   "p99_ms": 187.3
+  },
+  "wave_a": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "race_late_confirms": {
+   "410:hold_expired": 50
+  },
+  "race_new_holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "b_confirms": {
+   "200": 50
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": true,
+  "wall_s": 5.49,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 100,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "expiry_race",
+  "run": 3,
+  "timing": {
+   "n": 550,
+   "send_spread_ms": 65.2,
+   "all_done_ms": 220.2,
+   "p50_ms": 149.9,
+   "p99_ms": 176.7
+  },
+  "wave_a": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "race_late_confirms": {
+   "410:hold_expired": 50
+  },
+  "race_new_holds": {
+   "201": 50,
+   "409:sold_out": 450
+  },
+  "b_confirms": {
+   "200": 50
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": true,
+  "wall_s": 5.54,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 100,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "chaos",
+  "run": 1,
+  "duration_s": 10.0,
+  "requests": 8762,
+  "responses": {
+   "200": 53,
+   "201": 106,
+   "409": 8600,
+   "410": 3
+  },
+  "holds_granted": 106,
+  "confirmed": 50,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.54,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 106,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "chaos",
+  "run": 2,
+  "duration_s": 10.0,
+  "requests": 9752,
+  "responses": {
+   "200": 38,
+   "201": 95,
+   "409": 9612,
+   "410": 7
+  },
+  "holds_granted": 95,
+  "confirmed": 49,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.7,
+  "verify": {
+   "bookings": 49,
+   "hold_records": 95,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "redis-4w",
+  "store": "redis",
+  "workers": 4,
+  "note": "4 processes sharing Redis",
+  "scenario": "chaos",
+  "run": 3,
+  "duration_s": 10.0,
+  "requests": 8653,
+  "responses": {
+   "200": 62,
+   "201": 119,
+   "409": 8465,
+   "410": 7
+  },
+  "holds_granted": 119,
+  "confirmed": 50,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.75,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 119,
+   "violations": 0,
+   "sample_violations": []
+  },
+  "no_double_booking": true
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "same_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 49.4,
+   "all_done_ms": 194.2,
+   "p50_ms": 112.8,
+   "p99_ms": 164.9
+  },
+  "responses": {
+   "201": 4,
+   "409:seat_unavailable": 496
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": false,
+  "wall_s": 1.22,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 3,
+   "sample_violations": [
+    "I8 seat 1: users u1 and u11 were both told they hold it at the same time",
+    "I8 seat 1: users u11 and u15 were both told they hold it at the same time",
+    "I8 seat 1: users u15 and u369 were both told they hold it at the same time"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "same_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 50.9,
+   "all_done_ms": 167.8,
+   "p50_ms": 106.9,
+   "p99_ms": 129.6
+  },
+  "responses": {
+   "201": 4,
+   "409:seat_unavailable": 496
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": false,
+  "wall_s": 1.18,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 3,
+   "sample_violations": [
+    "I8 seat 1: users u8 and u0 were both told they hold it at the same time",
+    "I8 seat 1: users u0 and u4 were both told they hold it at the same time",
+    "I8 seat 1: users u4 and u388 were both told they hold it at the same time"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "same_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 61.8,
+   "all_done_ms": 182.9,
+   "p50_ms": 104.2,
+   "p99_ms": 137.1
+  },
+  "responses": {
+   "201": 4,
+   "409:seat_unavailable": 496
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": false,
+  "wall_s": 1.19,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 1,
+   "violations": 3,
+   "sample_violations": [
+    "I8 seat 1: users u2 and u1 were both told they hold it at the same time",
+    "I8 seat 1: users u1 and u246 were both told they hold it at the same time",
+    "I8 seat 1: users u246 and u138 were both told they hold it at the same time"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "any_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 58.2,
+   "all_done_ms": 207.8,
+   "p50_ms": 136.9,
+   "p99_ms": 168.2
+  },
+  "responses": {
+   "201": 200,
+   "409:sold_out": 300
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": false,
+  "wall_s": 1.23,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 150,
+   "sample_violations": [
+    "I8 seat 26: users u118 and u238 were both told they hold it at the same time",
+    "I8 seat 26: users u238 and u0 were both told they hold it at the same time",
+    "I8 seat 26: users u0 and u155 were both told they hold it at the same time"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "any_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 51.7,
+   "all_done_ms": 182.1,
+   "p50_ms": 112.5,
+   "p99_ms": 149.0
+  },
+  "responses": {
+   "201": 200,
+   "409:sold_out": 300
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": false,
+  "wall_s": 1.24,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 150,
+   "sample_violations": [
+    "I8 seat 6: users u196 and u0 were both told they hold it at the same time",
+    "I8 seat 6: users u0 and u21 were both told they hold it at the same time",
+    "I8 seat 6: users u21 and u329 were both told they hold it at the same time"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "any_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 60.7,
+   "all_done_ms": 204.5,
+   "p50_ms": 124.2,
+   "p99_ms": 163.5
+  },
+  "responses": {
+   "201": 200,
+   "409:sold_out": 300
+  },
+  "expected": "50 x 201, seats 1..50",
+  "passed_expectation": false,
+  "wall_s": 1.22,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 150,
+   "sample_violations": [
+    "I8 seat 20: users u114 and u0 were both told they hold it at the same time",
+    "I8 seat 20: users u0 and u100 were both told they hold it at the same time",
+    "I8 seat 20: users u100 and u115 were both told they hold it at the same time"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "random_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 61.7,
+   "all_done_ms": 197.1,
+   "p50_ms": 121.9,
+   "p99_ms": 151.1
+  },
+  "responses": {
+   "201": 189,
+   "409:seat_unavailable": 311
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": false,
+  "wall_s": 1.21,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 47,
+   "violations": 139,
+   "sample_violations": [
+    "I8 seat 8: users u1 and u167 were both told they hold it at the same time",
+    "I8 seat 8: users u167 and u436 were both told they hold it at the same time",
+    "I8 seat 8: users u436 and u247 were both told they hold it at the same time"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "random_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 53.0,
+   "all_done_ms": 183.8,
+   "p50_ms": 116.8,
+   "p99_ms": 147.2
+  },
+  "responses": {
+   "201": 186,
+   "409:seat_unavailable": 314
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": false,
+  "wall_s": 1.22,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 50,
+   "violations": 136,
+   "sample_violations": [
+    "I8 seat 8: users u1 and u149 were both told they hold it at the same time",
+    "I8 seat 8: users u149 and u167 were both told they hold it at the same time",
+    "I8 seat 8: users u167 and u374 were both told they hold it at the same time"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "random_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 47.8,
+   "all_done_ms": 207.9,
+   "p50_ms": 135.3,
+   "p99_ms": 171.0
+  },
+  "responses": {
+   "201": 184,
+   "409:seat_unavailable": 316
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": false,
+  "wall_s": 1.24,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 44,
+   "violations": 134,
+   "sample_violations": [
+    "I8 seat 41: users u94 and u0 were both told they hold it at the same time",
+    "I8 seat 41: users u0 and u81 were both told they hold it at the same time",
+    "I8 seat 41: users u81 and u151 were both told they hold it at the same time"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "full_flow",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 44.4,
+   "all_done_ms": 169.6,
+   "p50_ms": 106.8,
+   "p99_ms": 133.6
+  },
+  "confirm_timing": {
+   "n": 400,
+   "send_spread_ms": 39.8,
+   "all_done_ms": 152.8,
+   "p50_ms": 82.2,
+   "p99_ms": 120.3
+  },
+  "holds": {
+   "201": 200,
+   "409:sold_out": 300
+  },
+  "confirms": {
+   "200": 94,
+   "404:hold_not_found": 306
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": false,
+  "wall_s": 2.4,
+  "verify": {
+   "bookings": 37,
+   "hold_records": 50,
+   "violations": 172,
+   "sample_violations": [
+    "I6 seat table [6, 8, 10, 13, 14, 23, 25, 27, 29, 30, 32, 34, 35, 37, 39, 40, 42, 45, 46, 49, 50] != bookings [1, 2, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 32, 33, 36, 37, 38, 41, 42, 43, 46, 49, 50]",
+    "I7 seat 8: 2 different users told 'confirmed'",
+    "I7 seat 14: 2 different users told 'confirmed'"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "full_flow",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 52.0,
+   "all_done_ms": 189.6,
+   "p50_ms": 121.4,
+   "p99_ms": 152.6
+  },
+  "confirm_timing": {
+   "n": 400,
+   "send_spread_ms": 52.8,
+   "all_done_ms": 165.5,
+   "p50_ms": 96.9,
+   "p99_ms": 118.1
+  },
+  "holds": {
+   "201": 200,
+   "409:sold_out": 300
+  },
+  "confirms": {
+   "200": 104,
+   "404:hold_not_found": 296
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": false,
+  "wall_s": 2.38,
+  "verify": {
+   "bookings": 42,
+   "hold_records": 50,
+   "violations": 221,
+   "sample_violations": [
+    "I4 booking seat 1 has no hold record",
+    "I4 booking seat 2 has no hold record",
+    "I4 booking seat 3 has no hold record"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "full_flow",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 69.3,
+   "all_done_ms": 212.5,
+   "p50_ms": 134.7,
+   "p99_ms": 162.0
+  },
+  "confirm_timing": {
+   "n": 400,
+   "send_spread_ms": 53.0,
+   "all_done_ms": 153.2,
+   "p50_ms": 91.6,
+   "p99_ms": 121.3
+  },
+  "holds": {
+   "201": 200,
+   "409:sold_out": 300
+  },
+  "confirms": {
+   "200": 136,
+   "404:hold_not_found": 264
+  },
+  "expected": "50 holds, 100 confirm calls all 200, 50 bookings",
+  "passed_expectation": false,
+  "wall_s": 2.4,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 50,
+   "violations": 249,
+   "sample_violations": [
+    "I4 booking seat 1 has no hold record",
+    "I4 booking seat 2 has no hold record",
+    "I4 booking seat 3 has no hold record"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "expiry_race",
+  "run": 1,
+  "timing": {
+   "n": 700,
+   "send_spread_ms": 65.8,
+   "all_done_ms": 275.9,
+   "p50_ms": 188.6,
+   "p99_ms": 228.5
+  },
+  "wave_a": {
+   "201": 200,
+   "409:sold_out": 300
+  },
+  "race_late_confirms": {
+   "404:hold_not_found": 141,
+   "410:hold_expired": 59
+  },
+  "race_new_holds": {
+   "201": 200,
+   "409:sold_out": 300
+  },
+  "b_confirms": {
+   "200": 50,
+   "404:hold_not_found": 150
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": false,
+  "wall_s": 5.63,
+  "verify": {
+   "bookings": 18,
+   "hold_records": 100,
+   "violations": 347,
+   "sample_violations": [
+    "I4 booking seat 5 has no hold record",
+    "I4 booking seat 6 has no hold record",
+    "I4 booking seat 8 has no hold record"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "expiry_race",
+  "run": 2,
+  "timing": {
+   "n": 700,
+   "send_spread_ms": 47.6,
+   "all_done_ms": 211.0,
+   "p50_ms": 145.4,
+   "p99_ms": 183.0
+  },
+  "wave_a": {
+   "201": 200,
+   "409:sold_out": 300
+  },
+  "race_late_confirms": {
+   "404:hold_not_found": 159,
+   "410:hold_expired": 41
+  },
+  "race_new_holds": {
+   "201": 197,
+   "409:sold_out": 303
+  },
+  "b_confirms": {
+   "200": 53,
+   "404:hold_not_found": 144
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": false,
+  "wall_s": 5.5,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 97,
+   "violations": 344,
+   "sample_violations": [
+    "I7 seat 1: client told confirmed but DB owner is None",
+    "I7 seat 2: client told confirmed but DB owner is None",
+    "I7 seat 3: client told confirmed but DB owner is None"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "expiry_race",
+  "run": 3,
+  "timing": {
+   "n": 700,
+   "send_spread_ms": 57.4,
+   "all_done_ms": 236.4,
+   "p50_ms": 156.7,
+   "p99_ms": 198.5
+  },
+  "wave_a": {
+   "201": 200,
+   "409:sold_out": 300
+  },
+  "race_late_confirms": {
+   "404:hold_not_found": 154,
+   "410:hold_expired": 46
+  },
+  "race_new_holds": {
+   "201": 200,
+   "409:sold_out": 300
+  },
+  "b_confirms": {
+   "200": 50,
+   "404:hold_not_found": 150
+  },
+  "expected": "A late confirms all 410; 50 B holds; 50 B confirms",
+  "passed_expectation": false,
+  "wall_s": 5.55,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 100,
+   "violations": 346,
+   "sample_violations": [
+    "I6 seat table [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 40, 41, 42, 43, 44, 45, 47, 48, 49] != bookings []",
+    "I7 seat 22: client told confirmed but DB owner is None",
+    "I7 seat 23: client told confirmed but DB owner is None"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "chaos",
+  "run": 1,
+  "duration_s": 10.0,
+  "requests": 14246,
+  "responses": {
+   "200": 125,
+   "201": 620,
+   "404": 309,
+   "409": 13187,
+   "410": 5
+  },
+  "holds_granted": 620,
+  "confirmed": 171,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.35,
+  "verify": {
+   "bookings": 50,
+   "hold_records": 166,
+   "violations": 557,
+   "sample_violations": [
+    "I4 booking seat 1 has no hold record",
+    "I4 booking seat 2 has no hold record",
+    "I4 booking seat 3 has no hold record"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "chaos",
+  "run": 2,
+  "duration_s": 10.0,
+  "requests": 10707,
+  "responses": {
+   "200": 134,
+   "201": 793,
+   "404": 496,
+   "409": 9275,
+   "410": 9
+  },
+  "holds_granted": 793,
+  "confirmed": 131,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.47,
+  "verify": {
+   "bookings": 44,
+   "hold_records": 237,
+   "violations": 757,
+   "sample_violations": [
+    "I4 booking seat 1 has no hold record",
+    "I4 booking seat 2 has no hold record",
+    "I4 booking seat 3 has no hold record"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "memory-4w",
+  "store": "memory",
+  "workers": 4,
+  "note": "MISUSE: 4 processes, each with its own memory",
+  "scenario": "chaos",
+  "run": 3,
+  "duration_s": 10.0,
+  "requests": 17330,
+  "responses": {
+   "200": 136,
+   "201": 778,
+   "404": 462,
+   "409": 15952,
+   "410": 2
+  },
+  "holds_granted": 778,
+  "confirmed": 146,
+  "expected": "invariants hold under churn",
+  "passed_expectation": true,
+  "wall_s": 11.48,
+  "verify": {
+   "bookings": 42,
+   "hold_records": 191,
+   "violations": 671,
+   "sample_violations": [
+    "I6 seat table [1, 4, 7, 8, 12, 13, 14, 15, 16, 18, 19, 21, 22, 23, 24, 27, 28, 29, 32, 35, 40, 44, 45, 47, 49, 50] != bookings [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 23, 24, 25, 27, 28, 29, 31, 32, 33, 34, 35, 36, 37, 38, 39, 41, 42, 43, 45, 46, 47, 48, 49, 50]",
+    "I7 seat 12: 4 different users told 'confirmed'",
+    "I7 seat 15: 3 different users told 'confirmed'"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "naive-postgres-4w",
+  "store": "naive-postgres",
+  "workers": 4,
+  "note": "NEGATIVE CONTROL: check-then-write",
+  "scenario": "same_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 48.8,
+   "all_done_ms": 345.1,
+   "p50_ms": 207.8,
+   "p99_ms": 297.0
+  },
+  "responses": {
+   "201": 4,
+   "409:seat_unavailable": 496
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": false,
+  "wall_s": 1.36,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 4,
+   "violations": 6,
+   "sample_violations": [
+    "I5 seat 1: hold f1380051 by u7 started at 1797849537.978 while hold a7a61063 by u3 was live until 1797849657.977752",
+    "I5 seat 1: hold 6b8c7401 by u395 started at 1797849537.993 while hold f1380051 by u7 was live until 1797849657.978431",
+    "I5 seat 1: hold 7dc945ba by u399 started at 1797849537.994 while hold 6b8c7401 by u395 was live until 1797849657.9932797"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "naive-postgres-4w",
+  "store": "naive-postgres",
+  "workers": 4,
+  "note": "NEGATIVE CONTROL: check-then-write",
+  "scenario": "same_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 52.2,
+   "all_done_ms": 357.9,
+   "p50_ms": 212.4,
+   "p99_ms": 311.4
+  },
+  "responses": {
+   "201": 2,
+   "409:seat_unavailable": 498
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": false,
+  "wall_s": 1.37,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 2,
+   "violations": 2,
+   "sample_violations": [
+    "I5 seat 1: hold b2ac472d by u5 started at 1797849540.886 while hold 06c8133a by u1 was live until 1797849660.885639",
+    "I8 seat 1: users u1 and u5 were both told they hold it at the same time"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "naive-postgres-4w",
+  "store": "naive-postgres",
+  "workers": 4,
+  "note": "NEGATIVE CONTROL: check-then-write",
+  "scenario": "same_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 111.3,
+   "all_done_ms": 453.8,
+   "p50_ms": 237.0,
+   "p99_ms": 355.6
+  },
+  "responses": {
+   "201": 2,
+   "409:seat_unavailable": 498
+  },
+  "expected": "exactly 1 x 201",
+  "passed_expectation": false,
+  "wall_s": 1.47,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 2,
+   "violations": 2,
+   "sample_violations": [
+    "I5 seat 1: hold 92e85421 by u17 started at 1797849543.731 while hold 9add3d87 by u9 was live until 1797849663.7304838",
+    "I8 seat 1: users u9 and u17 were both told they hold it at the same time"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "naive-postgres-4w",
+  "store": "naive-postgres",
+  "workers": 4,
+  "note": "NEGATIVE CONTROL: check-then-write",
+  "scenario": "random_seat",
+  "run": 1,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 44.4,
+   "all_done_ms": 343.2,
+   "p50_ms": 217.5,
+   "p99_ms": 303.5
+  },
+  "responses": {
+   "201": 59,
+   "409:seat_unavailable": 441
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": false,
+  "wall_s": 1.38,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 59,
+   "violations": 18,
+   "sample_violations": [
+    "I5 seat 40: hold 1cd05866 by u380 started at 1797849546.628 while hold 018f8c68 by u64 was live until 1797849666.6193888",
+    "I5 seat 49: hold f6b6e9a1 by u44 started at 1797849546.622 while hold 1ed30934 by u36 was live until 1797849666.6217191",
+    "I5 seat 30: hold 9f15a8d8 by u56 started at 1797849546.628 while hold 100f21bf by u80 was live until 1797849666.6222847"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "naive-postgres-4w",
+  "store": "naive-postgres",
+  "workers": 4,
+  "note": "NEGATIVE CONTROL: check-then-write",
+  "scenario": "random_seat",
+  "run": 2,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 50.9,
+   "all_done_ms": 329.5,
+   "p50_ms": 231.6,
+   "p99_ms": 278.8
+  },
+  "responses": {
+   "201": 67,
+   "409:seat_unavailable": 433
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": false,
+  "wall_s": 1.37,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 67,
+   "violations": 34,
+   "sample_violations": [
+    "I5 seat 9: hold 83c72edc by u463 started at 1797849549.479 while hold deacc08f by u7 was live until 1797849669.474035",
+    "I5 seat 48: hold aa25c579 by u467 started at 1797849549.480 while hold cafe6823 by u3 was live until 1797849669.4734418",
+    "I5 seat 10: hold ffdd365a by u195 started at 1797849549.485 while hold 34d93662 by u128 was live until 1797849669.479434"
+   ]
+  },
+  "no_double_booking": false
+ },
+ {
+  "target": "naive-postgres-4w",
+  "store": "naive-postgres",
+  "workers": 4,
+  "note": "NEGATIVE CONTROL: check-then-write",
+  "scenario": "random_seat",
+  "run": 3,
+  "timing": {
+   "n": 500,
+   "send_spread_ms": 63.6,
+   "all_done_ms": 381.3,
+   "p50_ms": 243.1,
+   "p99_ms": 328.4
+  },
+  "responses": {
+   "201": 62,
+   "409:seat_unavailable": 438
+  },
+  "expected": "50 x 201 (one per distinct seat requested)",
+  "passed_expectation": false,
+  "wall_s": 1.45,
+  "verify": {
+   "bookings": 0,
+   "hold_records": 62,
+   "violations": 24,
+   "sample_violations": [
+    "I5 seat 28: hold 09ada8d3 by u339 started at 1797849552.362 while hold 66d9c67c by u15 was live until 1797849672.3506098",
+    "I5 seat 48: hold 888e5fea by u3 started at 1797849552.364 while hold 58a1096b by u11 was live until 1797849672.3501835",
+    "I5 seat 48: hold fd8ea5e6 by u8 started at 1797849552.370 while hold 888e5fea by u3 was live until 1797849672.3644085"
+   ]
+  },
+  "no_double_booking": false
+ }
+]

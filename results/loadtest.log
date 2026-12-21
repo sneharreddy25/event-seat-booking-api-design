@@ -1,0 +1,97 @@
+memory-1w          same_seat    #1 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 41.4, 'all_done_ms': 182.7, 'p50_ms': 115.1, 'p99_ms': 142.2} {'201': 1, '409:seat_unavailable': 499}
+memory-1w          same_seat    #2 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 48.5, 'all_done_ms': 217.1, 'p50_ms': 127.6, 'p99_ms': 174.0} {'201': 1, '409:seat_unavailable': 499}
+memory-1w          same_seat    #3 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 49.3, 'all_done_ms': 206.7, 'p50_ms': 128.0, 'p99_ms': 163.6} {'201': 1, '409:seat_unavailable': 499}
+memory-1w          any_seat     #1 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 49.6, 'all_done_ms': 228.7, 'p50_ms': 125.0, 'p99_ms': 186.4} {'201': 50, '409:sold_out': 450}
+memory-1w          any_seat     #2 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 36.1, 'all_done_ms': 189.3, 'p50_ms': 104.9, 'p99_ms': 157.8} {'201': 50, '409:sold_out': 450}
+memory-1w          any_seat     #3 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 43.3, 'all_done_ms': 187.9, 'p50_ms': 125.3, 'p99_ms': 146.3} {'201': 50, '409:sold_out': 450}
+memory-1w          random_seat  #1 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 54.7, 'all_done_ms': 214.8, 'p50_ms': 143.0, 'p99_ms': 164.8} {'201': 50, '409:seat_unavailable': 450}
+memory-1w          random_seat  #2 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 46.9, 'all_done_ms': 195.3, 'p50_ms': 113.4, 'p99_ms': 162.1} {'201': 50, '409:seat_unavailable': 450}
+memory-1w          random_seat  #3 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 44.0, 'all_done_ms': 218.3, 'p50_ms': 137.9, 'p99_ms': 183.7} {'201': 50, '409:seat_unavailable': 450}
+memory-1w          full_flow    #1 expectation=OK  violations=   0 bookings= 50 {'n': 500, 'send_spread_ms': 43.1, 'all_done_ms': 182.1, 'p50_ms': 117.3, 'p99_ms': 139.5} 
+memory-1w          full_flow    #2 expectation=OK  violations=   0 bookings= 50 {'n': 500, 'send_spread_ms': 40.3, 'all_done_ms': 186.9, 'p50_ms': 92.8, 'p99_ms': 151.9} 
+memory-1w          full_flow    #3 expectation=OK  violations=   0 bookings= 50 {'n': 500, 'send_spread_ms': 44.7, 'all_done_ms': 186.0, 'p50_ms': 128.3, 'p99_ms': 143.8} 
+memory-1w          expiry_race  #1 expectation=OK  violations=   0 bookings= 50 {'n': 550, 'send_spread_ms': 44.9, 'all_done_ms': 210.4, 'p50_ms': 115.3, 'p99_ms': 176.0} 
+memory-1w          expiry_race  #2 expectation=OK  violations=   0 bookings= 50 {'n': 550, 'send_spread_ms': 48.9, 'all_done_ms': 218.6, 'p50_ms': 118.5, 'p99_ms': 177.5} 
+memory-1w          expiry_race  #3 expectation=OK  violations=   0 bookings= 50 {'n': 550, 'send_spread_ms': 46.9, 'all_done_ms': 242.4, 'p50_ms': 127.2, 'p99_ms': 202.8} 
+memory-1w          chaos        #1 expectation=OK  violations=   0 bookings= 50  {'200': 51, '201': 104, '409': 20880, '410': 3}
+memory-1w          chaos        #2 expectation=OK  violations=   0 bookings= 50  {'200': 33, '201': 84, '409': 21344, '410': 1}
+memory-1w          chaos        #3 expectation=OK  violations=   0 bookings= 50  {'200': 48, '201': 99, '409': 19484, '410': 1}
+sqlite-4w          same_seat    #1 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 53.6, 'all_done_ms': 441.7, 'p50_ms': 168.3, 'p99_ms': 267.4} {'201': 1, '409:seat_unavailable': 499}
+sqlite-4w          same_seat    #2 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 47.4, 'all_done_ms': 755.1, 'p50_ms': 205.4, 'p99_ms': 326.0} {'201': 1, '409:seat_unavailable': 499}
+sqlite-4w          same_seat    #3 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 41.0, 'all_done_ms': 343.4, 'p50_ms': 160.7, 'p99_ms': 254.3} {'201': 1, '409:seat_unavailable': 499}
+sqlite-4w          any_seat     #1 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 46.6, 'all_done_ms': 544.9, 'p50_ms': 218.9, 'p99_ms': 349.8} {'201': 50, '409:sold_out': 450}
+sqlite-4w          any_seat     #2 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 44.2, 'all_done_ms': 648.7, 'p50_ms': 197.7, 'p99_ms': 349.9} {'201': 50, '409:sold_out': 450}
+sqlite-4w          any_seat     #3 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 50.0, 'all_done_ms': 375.8, 'p50_ms': 194.4, 'p99_ms': 305.3} {'201': 50, '409:sold_out': 450}
+sqlite-4w          random_seat  #1 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 52.9, 'all_done_ms': 863.9, 'p50_ms': 220.9, 'p99_ms': 430.2} {'201': 50, '409:seat_unavailable': 450}
+sqlite-4w          random_seat  #2 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 56.9, 'all_done_ms': 547.5, 'p50_ms': 227.8, 'p99_ms': 349.7} {'201': 50, '409:seat_unavailable': 450}
+sqlite-4w          random_seat  #3 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 40.3, 'all_done_ms': 547.8, 'p50_ms': 233.1, 'p99_ms': 346.6} {'201': 50, '409:seat_unavailable': 450}
+sqlite-4w          full_flow    #1 expectation=OK  violations=   0 bookings= 50 {'n': 500, 'send_spread_ms': 46.8, 'all_done_ms': 445.6, 'p50_ms': 206.0, 'p99_ms': 282.7} 
+sqlite-4w          full_flow    #2 expectation=OK  violations=   0 bookings= 50 {'n': 500, 'send_spread_ms': 52.3, 'all_done_ms': 387.0, 'p50_ms': 203.0, 'p99_ms': 318.7} 
+sqlite-4w          full_flow    #3 expectation=OK  violations=   0 bookings= 50 {'n': 500, 'send_spread_ms': 49.3, 'all_done_ms': 441.2, 'p50_ms': 203.5, 'p99_ms': 314.8} 
+sqlite-4w          expiry_race  #1 expectation=OK  violations=   0 bookings= 50 {'n': 550, 'send_spread_ms': 55.1, 'all_done_ms': 464.4, 'p50_ms': 233.7, 'p99_ms': 362.5} 
+sqlite-4w          expiry_race  #2 expectation=OK  violations=   0 bookings= 50 {'n': 550, 'send_spread_ms': 37.7, 'all_done_ms': 521.2, 'p50_ms': 177.3, 'p99_ms': 295.1} 
+sqlite-4w          expiry_race  #3 expectation=OK  violations=   0 bookings= 50 {'n': 550, 'send_spread_ms': 47.2, 'all_done_ms': 527.9, 'p50_ms': 233.1, 'p99_ms': 353.1} 
+sqlite-4w          chaos        #1 expectation=OK  violations=   0 bookings= 50  {'200': 42, '201': 99, '409': 8119, '410': 7}
+sqlite-4w          chaos        #2 expectation=OK  violations=   0 bookings= 50  {'200': 58, '201': 121, '409': 7251, '410': 13}
+sqlite-4w          chaos        #3 expectation=OK  violations=   0 bookings= 49  {'200': 43, '201': 102, '409': 7191, '410': 9}
+postgres-4w        same_seat    #1 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 42.5, 'all_done_ms': 838.4, 'p50_ms': 516.8, 'p99_ms': 792.5} {'201': 1, '409:seat_unavailable': 499}
+postgres-4w        same_seat    #2 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 63.6, 'all_done_ms': 776.0, 'p50_ms': 493.9, 'p99_ms': 709.4} {'201': 1, '409:seat_unavailable': 499}
+postgres-4w        same_seat    #3 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 44.9, 'all_done_ms': 809.7, 'p50_ms': 521.3, 'p99_ms': 764.1} {'201': 1, '409:seat_unavailable': 499}
+postgres-4w        any_seat     #1 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 42.0, 'all_done_ms': 380.8, 'p50_ms': 276.9, 'p99_ms': 350.7} {'201': 50, '409:sold_out': 450}
+postgres-4w        any_seat     #2 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 52.8, 'all_done_ms': 449.9, 'p50_ms': 278.8, 'p99_ms': 397.2} {'201': 50, '409:sold_out': 450}
+postgres-4w        any_seat     #3 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 60.9, 'all_done_ms': 370.0, 'p50_ms': 253.9, 'p99_ms': 326.1} {'201': 50, '409:sold_out': 450}
+postgres-4w        random_seat  #1 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 49.0, 'all_done_ms': 453.8, 'p50_ms': 284.8, 'p99_ms': 410.7} {'201': 50, '409:seat_unavailable': 450}
+postgres-4w        random_seat  #2 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 47.0, 'all_done_ms': 415.4, 'p50_ms': 256.6, 'p99_ms': 366.2} {'201': 50, '409:seat_unavailable': 450}
+postgres-4w        random_seat  #3 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 46.0, 'all_done_ms': 453.1, 'p50_ms': 281.6, 'p99_ms': 419.1} {'201': 50, '409:seat_unavailable': 450}
+postgres-4w        full_flow    #1 expectation=OK  violations=   0 bookings= 50 {'n': 500, 'send_spread_ms': 36.8, 'all_done_ms': 383.9, 'p50_ms': 242.0, 'p99_ms': 350.3} 
+postgres-4w        full_flow    #2 expectation=OK  violations=   0 bookings= 50 {'n': 500, 'send_spread_ms': 46.3, 'all_done_ms': 363.1, 'p50_ms': 217.2, 'p99_ms': 316.8} 
+postgres-4w        full_flow    #3 expectation=OK  violations=   0 bookings= 50 {'n': 500, 'send_spread_ms': 54.3, 'all_done_ms': 449.8, 'p50_ms': 271.7, 'p99_ms': 402.2} 
+postgres-4w        expiry_race  #1 expectation=OK  violations=   0 bookings= 50 {'n': 550, 'send_spread_ms': 64.9, 'all_done_ms': 474.8, 'p50_ms': 248.3, 'p99_ms': 412.7} 
+postgres-4w        expiry_race  #2 expectation=OK  violations=   0 bookings= 50 {'n': 550, 'send_spread_ms': 44.3, 'all_done_ms': 388.8, 'p50_ms': 242.2, 'p99_ms': 349.4} 
+postgres-4w        expiry_race  #3 expectation=OK  violations=   0 bookings= 50 {'n': 550, 'send_spread_ms': 73.9, 'all_done_ms': 498.9, 'p50_ms': 303.3, 'p99_ms': 443.6} 
+postgres-4w        chaos        #1 expectation=OK  violations=   0 bookings= 50  {'200': 66, '201': 144, '409': 5648, '410': 28}
+postgres-4w        chaos        #2 expectation=OK  violations=   0 bookings= 50  {'200': 55, '201': 132, '409': 5878, '410': 27}
+postgres-4w        chaos        #3 expectation=OK  violations=   0 bookings= 50  {'200': 36, '201': 93, '409': 6508, '410': 7}
+redis-4w           same_seat    #1 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 35.8, 'all_done_ms': 252.1, 'p50_ms': 196.0, 'p99_ms': 226.5} {'201': 1, '409:seat_unavailable': 499}
+redis-4w           same_seat    #2 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 49.3, 'all_done_ms': 253.5, 'p50_ms': 187.5, 'p99_ms': 213.5} {'201': 1, '409:seat_unavailable': 499}
+redis-4w           same_seat    #3 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 41.4, 'all_done_ms': 258.9, 'p50_ms': 198.2, 'p99_ms': 237.0} {'201': 1, '409:seat_unavailable': 499}
+redis-4w           any_seat     #1 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 43.0, 'all_done_ms': 274.8, 'p50_ms': 181.1, 'p99_ms': 236.9} {'201': 50, '409:sold_out': 450}
+redis-4w           any_seat     #2 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 49.4, 'all_done_ms': 263.2, 'p50_ms': 182.2, 'p99_ms': 235.5} {'201': 50, '409:sold_out': 450}
+redis-4w           any_seat     #3 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 39.6, 'all_done_ms': 241.7, 'p50_ms': 189.7, 'p99_ms': 220.0} {'201': 50, '409:sold_out': 450}
+redis-4w           random_seat  #1 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 49.1, 'all_done_ms': 254.6, 'p50_ms': 175.6, 'p99_ms': 228.0} {'201': 50, '409:seat_unavailable': 450}
+redis-4w           random_seat  #2 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 90.1, 'all_done_ms': 444.5, 'p50_ms': 325.2, 'p99_ms': 383.1} {'201': 50, '409:seat_unavailable': 450}
+redis-4w           random_seat  #3 expectation=OK  violations=   0 bookings=  0 {'n': 500, 'send_spread_ms': 54.9, 'all_done_ms': 269.3, 'p50_ms': 211.7, 'p99_ms': 235.4} {'201': 50, '409:seat_unavailable': 450}
+redis-4w           full_flow    #1 expectation=OK  violations=   0 bookings= 50 {'n': 500, 'send_spread_ms': 53.0, 'all_done_ms': 265.4, 'p50_ms': 209.3, 'p99_ms': 238.3} 
+redis-4w           full_flow    #2 expectation=OK  violations=   0 bookings= 50 {'n': 500, 'send_spread_ms': 75.8, 'all_done_ms': 316.0, 'p50_ms': 227.9, 'p99_ms': 253.8} 
+redis-4w           full_flow    #3 expectation=OK  violations=   0 bookings= 50 {'n': 500, 'send_spread_ms': 51.3, 'all_done_ms': 248.0, 'p50_ms': 191.1, 'p99_ms': 217.3} 
+redis-4w           expiry_race  #1 expectation=OK  violations=   0 bookings= 50 {'n': 550, 'send_spread_ms': 50.0, 'all_done_ms': 223.4, 'p50_ms': 138.8, 'p99_ms': 199.2} 
+redis-4w           expiry_race  #2 expectation=OK  violations=   0 bookings= 50 {'n': 550, 'send_spread_ms': 47.0, 'all_done_ms': 211.1, 'p50_ms': 146.5, 'p99_ms': 187.3} 
+redis-4w           expiry_race  #3 expectation=OK  violations=   0 bookings= 50 {'n': 550, 'send_spread_ms': 65.2, 'all_done_ms': 220.2, 'p50_ms': 149.9, 'p99_ms': 176.7} 
+redis-4w           chaos        #1 expectation=OK  violations=   0 bookings= 50  {'200': 53, '201': 106, '409': 8600, '410': 3}
+redis-4w           chaos        #2 expectation=OK  violations=   0 bookings= 49  {'200': 38, '201': 95, '409': 9612, '410': 7}
+redis-4w           chaos        #3 expectation=OK  violations=   0 bookings= 50  {'200': 62, '201': 119, '409': 8465, '410': 7}
+memory-4w          same_seat    #1 expectation=MISS violations=   3 bookings=  0 {'n': 500, 'send_spread_ms': 49.4, 'all_done_ms': 194.2, 'p50_ms': 112.8, 'p99_ms': 164.9} {'201': 4, '409:seat_unavailable': 496}
+memory-4w          same_seat    #2 expectation=MISS violations=   3 bookings=  0 {'n': 500, 'send_spread_ms': 50.9, 'all_done_ms': 167.8, 'p50_ms': 106.9, 'p99_ms': 129.6} {'201': 4, '409:seat_unavailable': 496}
+memory-4w          same_seat    #3 expectation=MISS violations=   3 bookings=  0 {'n': 500, 'send_spread_ms': 61.8, 'all_done_ms': 182.9, 'p50_ms': 104.2, 'p99_ms': 137.1} {'201': 4, '409:seat_unavailable': 496}
+memory-4w          any_seat     #1 expectation=MISS violations= 150 bookings=  0 {'n': 500, 'send_spread_ms': 58.2, 'all_done_ms': 207.8, 'p50_ms': 136.9, 'p99_ms': 168.2} {'201': 200, '409:sold_out': 300}
+memory-4w          any_seat     #2 expectation=MISS violations= 150 bookings=  0 {'n': 500, 'send_spread_ms': 51.7, 'all_done_ms': 182.1, 'p50_ms': 112.5, 'p99_ms': 149.0} {'201': 200, '409:sold_out': 300}
+memory-4w          any_seat     #3 expectation=MISS violations= 150 bookings=  0 {'n': 500, 'send_spread_ms': 60.7, 'all_done_ms': 204.5, 'p50_ms': 124.2, 'p99_ms': 163.5} {'201': 200, '409:sold_out': 300}
+memory-4w          random_seat  #1 expectation=MISS violations= 139 bookings=  0 {'n': 500, 'send_spread_ms': 61.7, 'all_done_ms': 197.1, 'p50_ms': 121.9, 'p99_ms': 151.1} {'201': 189, '409:seat_unavailable': 311}
+memory-4w          random_seat  #2 expectation=MISS violations= 136 bookings=  0 {'n': 500, 'send_spread_ms': 53.0, 'all_done_ms': 183.8, 'p50_ms': 116.8, 'p99_ms': 147.2} {'201': 186, '409:seat_unavailable': 314}
+memory-4w          random_seat  #3 expectation=MISS violations= 134 bookings=  0 {'n': 500, 'send_spread_ms': 47.8, 'all_done_ms': 207.9, 'p50_ms': 135.3, 'p99_ms': 171.0} {'201': 184, '409:seat_unavailable': 316}
+memory-4w          full_flow    #1 expectation=MISS violations= 172 bookings= 37 {'n': 500, 'send_spread_ms': 44.4, 'all_done_ms': 169.6, 'p50_ms': 106.8, 'p99_ms': 133.6} 
+memory-4w          full_flow    #2 expectation=MISS violations= 221 bookings= 42 {'n': 500, 'send_spread_ms': 52.0, 'all_done_ms': 189.6, 'p50_ms': 121.4, 'p99_ms': 152.6} 
+memory-4w          full_flow    #3 expectation=MISS violations= 249 bookings= 50 {'n': 500, 'send_spread_ms': 69.3, 'all_done_ms': 212.5, 'p50_ms': 134.7, 'p99_ms': 162.0} 
+memory-4w          expiry_race  #1 expectation=MISS violations= 347 bookings= 18 {'n': 700, 'send_spread_ms': 65.8, 'all_done_ms': 275.9, 'p50_ms': 188.6, 'p99_ms': 228.5} 
+memory-4w          expiry_race  #2 expectation=MISS violations= 344 bookings=  0 {'n': 700, 'send_spread_ms': 47.6, 'all_done_ms': 211.0, 'p50_ms': 145.4, 'p99_ms': 183.0} 
+memory-4w          expiry_race  #3 expectation=MISS violations= 346 bookings=  0 {'n': 700, 'send_spread_ms': 57.4, 'all_done_ms': 236.4, 'p50_ms': 156.7, 'p99_ms': 198.5} 
+memory-4w          chaos        #1 expectation=OK  violations= 557 bookings= 50  {'200': 125, '201': 620, '404': 309, '409': 13187, '410': 5}
+memory-4w          chaos        #2 expectation=OK  violations= 757 bookings= 44  {'200': 134, '201': 793, '404': 496, '409': 9275, '410': 9}
+memory-4w          chaos        #3 expectation=OK  violations= 671 bookings= 42  {'200': 136, '201': 778, '404': 462, '409': 15952, '410': 2}
+naive-postgres-4w  same_seat    #1 expectation=MISS violations=   6 bookings=  0 {'n': 500, 'send_spread_ms': 48.8, 'all_done_ms': 345.1, 'p50_ms': 207.8, 'p99_ms': 297.0} {'201': 4, '409:seat_unavailable': 496}
+naive-postgres-4w  same_seat    #2 expectation=MISS violations=   2 bookings=  0 {'n': 500, 'send_spread_ms': 52.2, 'all_done_ms': 357.9, 'p50_ms': 212.4, 'p99_ms': 311.4} {'201': 2, '409:seat_unavailable': 498}
+naive-postgres-4w  same_seat    #3 expectation=MISS violations=   2 bookings=  0 {'n': 500, 'send_spread_ms': 111.3, 'all_done_ms': 453.8, 'p50_ms': 237.0, 'p99_ms': 355.6} {'201': 2, '409:seat_unavailable': 498}
+naive-postgres-4w  random_seat  #1 expectation=MISS violations=  18 bookings=  0 {'n': 500, 'send_spread_ms': 44.4, 'all_done_ms': 343.2, 'p50_ms': 217.5, 'p99_ms': 303.5} {'201': 59, '409:seat_unavailable': 441}
+naive-postgres-4w  random_seat  #2 expectation=MISS violations=  34 bookings=  0 {'n': 500, 'send_spread_ms': 50.9, 'all_done_ms': 329.5, 'p50_ms': 231.6, 'p99_ms': 278.8} {'201': 67, '409:seat_unavailable': 433}
+naive-postgres-4w  random_seat  #3 expectation=MISS violations=  24 bookings=  0 {'n': 500, 'send_spread_ms': 63.6, 'all_done_ms': 381.3, 'p50_ms': 243.1, 'p99_ms': 328.4} {'201': 62, '409:seat_unavailable': 438}
+wrote results/loadtest.json
