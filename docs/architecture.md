@@ -255,6 +255,9 @@ flowchart TB
     class pg rec
 ```
 
+Service roles, security gaps and the steps to deploy are in
+[azure-deployment.md](azure-deployment.md).
+
 Before this goes live: take `user_id` from the verified token instead of the request body, add
 rate limits and a per-user hold limit, protect `/admin/holds`, move the database password to Key
 Vault, and rerun the 500-user scenarios against the deployed environment (for example with

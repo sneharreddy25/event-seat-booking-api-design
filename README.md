@@ -21,4 +21,5 @@ curl -XPOST localhost:8000/holds/<hold_id>/confirm -H 'content-type: application
 
 See **[REPORT.md](REPORT.md)** for design, scenarios, results and the proof argument, and
 **[docs/architecture.md](docs/architecture.md)** for architecture, request-flow, lifecycle and
-Azure diagrams.
+Azure diagrams, and **[docs/azure-deployment.md](docs/azure-deployment.md)** for the proposed
+Azure deployment (not yet deployed).
