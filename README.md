@@ -19,4 +19,6 @@ curl -XPOST localhost:8000/holds -H 'content-type: application/json' -d '{"user_
 curl -XPOST localhost:8000/holds/<hold_id>/confirm -H 'content-type: application/json' -d '{"user_id":"alice"}'
 ```
 
-See **REPORT.md** for design, scenarios, results and the proof argument.
+See **[REPORT.md](REPORT.md)** for design, scenarios, results and the proof argument, and
+**[docs/architecture.md](docs/architecture.md)** for architecture, request-flow, lifecycle and
+Azure diagrams.

@@ -16,6 +16,9 @@ the tests can detect the bug they are looking for.
 
 ## 1. Design
 
+Diagrams of the components, request flows, seat lifecycle and a proposed Azure deployment
+are in [docs/architecture.md](docs/architecture.md).
+
 ### 1.1 API
 
 | Method & path | Body | Success | Failure codes |
